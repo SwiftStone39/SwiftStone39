@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm SwiftStone39 🍃
 
-<!--
-**SwiftStone39/SwiftStone39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer. I break things, then fix them.
 
-Here are some ideas to get you started:
+> Hello! Exploring Julia. Mostly Lua. Conversational Spanish. 💻 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- `Python & SQL`
+- `C`
+- `Rust`
+- `OCaml`
+- `TypeScript & Node.js`
+- `JavaScript`
+
+### Curious about
+
+- CSS
+- distributed systems
+- databases
+
+### Quick intro
+
+- 📍 Based in Iasi, Romania
+- 🌱 Learning Portuguese and Vietnamese
+- 💬 Ask me about CSS
+- 🔭 Currently building a side project that keeps growing
+
+### These days
+
+- 📚 Learning Go and SQL
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring open source
+
+### Off-screen
+
+- Into cats
+- Will happily debate editor themes
